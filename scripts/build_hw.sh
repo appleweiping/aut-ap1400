@@ -24,7 +24,10 @@ STD=17
 EXTRA_LIBS=()
 DEFS=()
 case "$HW" in
-  HW2)  STD=20; EXTRA_LIBS+=(-lssl -lcrypto)
+  HW2)  STD=20
+        # OpenSSL, plus the Win32 system libs its STATIC archives depend on
+        # (needed because we link -static to dodge the ld iostream/EH crash).
+        EXTRA_LIBS+=(-lssl -lcrypto -lws2_32 -lcrypt32 -lgdi32 -luser32 -ladvapi32)
         # The course crypto.cpp uses OpenSSL's low-level RSA/SHA APIs, deprecated
         # (but still present) in OpenSSL 3.x. Silence the deprecation warnings.
         DEFS+=(-DOPENSSL_SUPPRESS_DEPRECATED) ;;

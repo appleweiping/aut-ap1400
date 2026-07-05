@@ -1,0 +1,63 @@
+>> building HW2 (c++20) ...
+>> built: /d/Project/programming/aut-ap1400/HW2/build/main.exe
+>> running HW2 tests ...
+RUNNING TESTS ...
+[==========] Running 15 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 15 tests from HW1Test
+[ RUN      ] HW1Test.TEST1
+[       OK ] HW1Test.TEST1 (15 ms)
+[ RUN      ] HW1Test.TEST2
+[       OK ] HW1Test.TEST2 (14 ms)
+[ RUN      ] HW1Test.TEST3
+[       OK ] HW1Test.TEST3 (12 ms)
+[ RUN      ] HW1Test.TEST4
+[       OK ] HW1Test.TEST4 (25 ms)
+[ RUN      ] HW1Test.TEST5
+[       OK ] HW1Test.TEST5 (10 ms)
+[ RUN      ] HW1Test.TEST6
+[       OK ] HW1Test.TEST6 (14 ms)
+[ RUN      ] HW1Test.TEST7
+[       OK ] HW1Test.TEST7 (19 ms)
+[ RUN      ] HW1Test.TEST8
+********************
+bryan : 5
+clint : 5
+********************
+[       OK ] HW1Test.TEST8 (19 ms)
+[ RUN      ] HW1Test.TEST9
+[       OK ] HW1Test.TEST9 (16 ms)
+[ RUN      ] HW1Test.TEST10
+[       OK ] HW1Test.TEST10 (0 ms)
+[ RUN      ] HW1Test.TEST11
+[       OK ] HW1Test.TEST11 (0 ms)
+[ RUN      ] HW1Test.TEST12
+[       OK ] HW1Test.TEST12 (21 ms)
+[ RUN      ] HW1Test.TEST13
+[       OK ] HW1Test.TEST13 (18 ms)
+[ RUN      ] HW1Test.TEST14
+********************
+bryan-clint-1.000000
+clint-sarah-2.500000
+sarah-bryan-0.500000
+********************
+[       OK ] HW1Test.TEST14 (21 ms)
+[ RUN      ] HW1Test.TEST15
+********************
+bryan : 5
+sarah : 5
+clint : 5
+********************
+sarah
+********************
+bryan : 4.5
+sarah : 13.25
+clint : 3.5
+********************
+[       OK ] HW1Test.TEST15 (28 ms)
+[----------] 15 tests from HW1Test (238 ms total)
+
+[----------] Global test environment tear-down
+[==========] 15 tests from 1 test suite ran. (239 ms total)
+[  PASSED  ] 15 tests.
+<<<SUCCESS>>>
