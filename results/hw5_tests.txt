@@ -1,0 +1,52 @@
+>> building HW5 (c++17) ...
+>> built: /d/Project/programming/aut-ap1400/HW5/build/main.exe
+>> running HW5 tests ...
+RUNNING TESTS ...
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from HW5Test
+[ RUN      ] HW5Test.TEST1
+[       OK ] HW5Test.TEST1 (0 ms)
+[ RUN      ] HW5Test.TEST2
+[       OK ] HW5Test.TEST2 (0 ms)
+[ RUN      ] HW5Test.TEST3
+[       OK ] HW5Test.TEST3 (0 ms)
+[ RUN      ] HW5Test.TEST4
+[       OK ] HW5Test.TEST4 (0 ms)
+[ RUN      ] HW5Test.TEST5
+[       OK ] HW5Test.TEST5 (0 ms)
+[ RUN      ] HW5Test.TEST6
+[       OK ] HW5Test.TEST6 (0 ms)
+[ RUN      ] HW5Test.TEST7
+[       OK ] HW5Test.TEST7 (0 ms)
+[ RUN      ] HW5Test.TEST8
+[       OK ] HW5Test.TEST8 (0 ms)
+[ RUN      ] HW5Test.TEST9
+[       OK ] HW5Test.TEST9 (0 ms)
+[ RUN      ] HW5Test.TEST10
+[       OK ] HW5Test.TEST10 (0 ms)
+[ RUN      ] HW5Test.TEST11
+brewing Cappuccino ...
+========================================
+  + Espresso (2 units)
+  + Milk (2 units)
+  + MilkFoam (1 unit)
+========================================
+Cappuccino is ready! total price: 55
+[       OK ] HW5Test.TEST11 (0 ms)
+[ RUN      ] HW5Test.TEST12
+brewing Mocha ...
+========================================
+  + Espresso (2 units)
+  + Milk (2 units)
+  + MilkFoam (1 unit)
+  + Chocolate (1 unit)
+========================================
+Mocha is ready! total price: 60
+[       OK ] HW5Test.TEST12 (0 ms)
+[----------] 12 tests from HW5Test (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 12 tests.
+<<<SUCCESS>>>
