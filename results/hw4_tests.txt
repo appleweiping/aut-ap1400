@@ -47,9 +47,9 @@ RUNNING TESTS ...
 [       OK ] HW4Test.TEST20 (0 ms)
 [ RUN      ] HW4Test.TEST21
 [       OK ] HW4Test.TEST21 (0 ms)
-[----------] 21 tests from HW4Test (1 ms total)
+[----------] 21 tests from HW4Test (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 21 tests from 1 test suite ran. (1 ms total)
+[==========] 21 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 21 tests.
 <<<SUCCESS>>>

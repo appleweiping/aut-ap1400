@@ -58,7 +58,12 @@ g++ -std=c++$STD -O0 -static "${DEFS[@]}" \
 echo ">> built: $OUT"
 [ "$MODE" = build ] && exit 0
 
-# HW6 reads resources/*.csv|txt relative to the working directory.
+# Some homeworks (HW6) read data files by bare name from the working directory.
+# The course CMake copies resources/* next to the binary (configure_file COPYONLY),
+# so mirror that: stage the resources into build/ and run the exe from there.
 echo ">> running $HW tests ..."
-cd "$DIR"
-"./build/main.exe"
+if [ -d "$DIR/resources" ]; then
+  cp -f "$DIR"/resources/*.txt "$DIR"/resources/*.csv "$BUILD/" 2>/dev/null || true
+fi
+cd "$BUILD"
+"./main.exe"

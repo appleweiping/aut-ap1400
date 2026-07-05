@@ -44,9 +44,9 @@ brewing Mocha ...
 ========================================
 Mocha is ready! total price: 60
 [       OK ] HW5Test.TEST12 (0 ms)
-[----------] 12 tests from HW5Test (1 ms total)
+[----------] 12 tests from HW5Test (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 12 tests from 1 test suite ran. (1 ms total)
+[==========] 12 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 12 tests.
 <<<SUCCESS>>>

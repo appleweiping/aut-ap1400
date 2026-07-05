@@ -12,12 +12,12 @@ RUNNING TESTS ...
 [ RUN      ] HW3Test.TEST3
 [       OK ] HW3Test.TEST3 (0 ms)
 [ RUN      ] HW3Test.TEST4
-adress of node: 0xbd4adff370
-adress of left: 0xbd4adff3b0
-adress of right: 0xbd4adff390
+adress of node: 0xb7cb7ff470
+adress of left: 0xb7cb7ff4b0
+adress of right: 0xb7cb7ff490
 ********************************************************************************
 PRINT A NODE
-0xbd4adff370     => value:10        left:0xbd4adff3b0     right:0xbd4adff390     
+0xb7cb7ff470     => value:10        left:0xb7cb7ff4b0     right:0xb7cb7ff490     
 ********************************************************************************
 [       OK ] HW3Test.TEST4 (0 ms)
 [ RUN      ] HW3Test.TEST5
@@ -35,12 +35,12 @@ PRINT A NODE
 [ RUN      ] HW3Test.TEST11
 PRINT A BINARY SEARCH TREE
 ********************************************************************************
-0x1e1682ab540    => value:25        left:0x1e1682ab640    right:0x1e1682ab560    
-0x1e1682ab640    => value:10        left:0x1e1682ab6e0    right:0x1e1682ab6a0    
-0x1e1682ab560    => value:50        left:0                right:0x1e1682ab680    
-0x1e1682ab6e0    => value:7         left:0                right:0                
-0x1e1682ab6a0    => value:15        left:0                right:0                
-0x1e1682ab680    => value:53        left:0                right:0                
+0x205c2e6b640    => value:25        left:0x205c2e6b660    right:0x205c2e6b680    
+0x205c2e6b660    => value:10        left:0x205c2e6b740    right:0x205c2e6b720    
+0x205c2e6b680    => value:50        left:0                right:0x205c2e6b700    
+0x205c2e6b740    => value:7         left:0                right:0                
+0x205c2e6b720    => value:15        left:0                right:0                
+0x205c2e6b700    => value:53        left:0                right:0                
 binary search tree size: 6
 ********************************************************************************
 [       OK ] HW3Test.TEST11 (0 ms)
@@ -86,7 +86,7 @@ here2
 [       OK ] HW3Test.TEST30 (0 ms)
 [ RUN      ] HW3Test.TEST31
 [       OK ] HW3Test.TEST31 (0 ms)
-[----------] 31 tests from HW3Test (1 ms total)
+[----------] 31 tests from HW3Test (0 ms total)
 
 [----------] Global test environment tear-down
 [==========] 31 tests from 1 test suite ran. (1 ms total)

@@ -6,58 +6,58 @@ RUNNING TESTS ...
 [----------] Global test environment set-up.
 [----------] 15 tests from HW1Test
 [ RUN      ] HW1Test.TEST1
-[       OK ] HW1Test.TEST1 (16 ms)
+[       OK ] HW1Test.TEST1 (24 ms)
 [ RUN      ] HW1Test.TEST2
-[       OK ] HW1Test.TEST2 (7 ms)
+[       OK ] HW1Test.TEST2 (9 ms)
 [ RUN      ] HW1Test.TEST3
-[       OK ] HW1Test.TEST3 (9 ms)
+[       OK ] HW1Test.TEST3 (6 ms)
 [ RUN      ] HW1Test.TEST4
-[       OK ] HW1Test.TEST4 (30 ms)
+[       OK ] HW1Test.TEST4 (28 ms)
 [ RUN      ] HW1Test.TEST5
-[       OK ] HW1Test.TEST5 (12 ms)
+[       OK ] HW1Test.TEST5 (14 ms)
 [ RUN      ] HW1Test.TEST6
-[       OK ] HW1Test.TEST6 (29 ms)
+[       OK ] HW1Test.TEST6 (16 ms)
 [ RUN      ] HW1Test.TEST7
-[       OK ] HW1Test.TEST7 (21 ms)
+[       OK ] HW1Test.TEST7 (17 ms)
 [ RUN      ] HW1Test.TEST8
 ********************
 bryan : 5
 clint : 5
 ********************
-[       OK ] HW1Test.TEST8 (17 ms)
+[       OK ] HW1Test.TEST8 (20 ms)
 [ RUN      ] HW1Test.TEST9
-[       OK ] HW1Test.TEST9 (8 ms)
+[       OK ] HW1Test.TEST9 (13 ms)
 [ RUN      ] HW1Test.TEST10
 [       OK ] HW1Test.TEST10 (0 ms)
 [ RUN      ] HW1Test.TEST11
 [       OK ] HW1Test.TEST11 (0 ms)
 [ RUN      ] HW1Test.TEST12
-[       OK ] HW1Test.TEST12 (18 ms)
+[       OK ] HW1Test.TEST12 (34 ms)
 [ RUN      ] HW1Test.TEST13
-[       OK ] HW1Test.TEST13 (16 ms)
+[       OK ] HW1Test.TEST13 (15 ms)
 [ RUN      ] HW1Test.TEST14
 ********************
 bryan-clint-1.000000
 clint-sarah-2.500000
 sarah-bryan-0.500000
 ********************
-[       OK ] HW1Test.TEST14 (28 ms)
+[       OK ] HW1Test.TEST14 (23 ms)
 [ RUN      ] HW1Test.TEST15
 ********************
 sarah : 5
-bryan : 5
 clint : 5
+bryan : 5
 ********************
-clint
+sarah
 ********************
-sarah : 7
+sarah : 13.25
+clint : 3.5
 bryan : 4.5
-clint : 9.75
 ********************
-[       OK ] HW1Test.TEST15 (38 ms)
-[----------] 15 tests from HW1Test (256 ms total)
+[       OK ] HW1Test.TEST15 (42 ms)
+[----------] 15 tests from HW1Test (268 ms total)
 
 [----------] Global test environment tear-down
-[==========] 15 tests from 1 test suite ran. (256 ms total)
+[==========] 15 tests from 1 test suite ran. (268 ms total)
 [  PASSED  ] 15 tests.
 <<<SUCCESS>>>

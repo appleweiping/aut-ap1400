@@ -1,0 +1,31 @@
+>> building HW6 (c++20) ...
+>> built: /d/Project/programming/aut-ap1400/HW6/build/main.exe
+>> running HW6 tests ...
+RUNNING TESTS ...
+[==========] Running 9 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 9 tests from HW6Test
+[ RUN      ] HW6Test.TEST1
+[       OK ] HW6Test.TEST1 (0 ms)
+[ RUN      ] HW6Test.TEST2
+[       OK ] HW6Test.TEST2 (0 ms)
+[ RUN      ] HW6Test.TEST3
+[       OK ] HW6Test.TEST3 (0 ms)
+[ RUN      ] HW6Test.TEST4
+[       OK ] HW6Test.TEST4 (0 ms)
+[ RUN      ] HW6Test.TEST5
+[       OK ] HW6Test.TEST5 (0 ms)
+[ RUN      ] HW6Test.TEST6
+[       OK ] HW6Test.TEST6 (0 ms)
+[ RUN      ] HW6Test.TEST7
+[       OK ] HW6Test.TEST7 (0 ms)
+[ RUN      ] HW6Test.TEST8
+[       OK ] HW6Test.TEST8 (0 ms)
+[ RUN      ] HW6Test.TEST9
+[       OK ] HW6Test.TEST9 (0 ms)
+[----------] 9 tests from HW6Test (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 9 tests.
+<<<SUCCESS>>>
