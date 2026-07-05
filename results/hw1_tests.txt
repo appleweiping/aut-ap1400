@@ -1,0 +1,64 @@
+RUNNING TESTS ...
+[==========] Running 24 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 24 tests from HW1Test
+[ RUN      ] HW1Test.ZEROS
+[       OK ] HW1Test.ZEROS (0 ms)
+[ RUN      ] HW1Test.ONES
+[       OK ] HW1Test.ONES (0 ms)
+[ RUN      ] HW1Test.RANDOM1
+random matrix [-5, 7)
+    -0.272     -2.089     -0.431     -0.472 
+    -0.615     -0.987     -2.928     -2.983 
+    -3.557      5.266     -3.213      1.053 
+    -4.412     -3.698      5.591      0.204 
+
+[       OK ] HW1Test.RANDOM1 (0 ms)
+[ RUN      ] HW1Test.RANDOM2
+[       OK ] HW1Test.RANDOM2 (0 ms)
+[ RUN      ] HW1Test.MULTIPLY1
+[       OK ] HW1Test.MULTIPLY1 (0 ms)
+[ RUN      ] HW1Test.MULTIPLY2
+[       OK ] HW1Test.MULTIPLY2 (0 ms)
+[ RUN      ] HW1Test.MULTIPLY3
+[       OK ] HW1Test.MULTIPLY3 (0 ms)
+[ RUN      ] HW1Test.MULTIPLY4
+[       OK ] HW1Test.MULTIPLY4 (0 ms)
+[ RUN      ] HW1Test.SUM1
+[       OK ] HW1Test.SUM1 (0 ms)
+[ RUN      ] HW1Test.SUM2
+[       OK ] HW1Test.SUM2 (0 ms)
+[ RUN      ] HW1Test.TRANSPOSE
+[       OK ] HW1Test.TRANSPOSE (0 ms)
+[ RUN      ] HW1Test.MINOR1
+[       OK ] HW1Test.MINOR1 (0 ms)
+[ RUN      ] HW1Test.MINOR2
+[       OK ] HW1Test.MINOR2 (0 ms)
+[ RUN      ] HW1Test.DETERMINANT1
+[       OK ] HW1Test.DETERMINANT1 (0 ms)
+[ RUN      ] HW1Test.DETERMINANT2
+[       OK ] HW1Test.DETERMINANT2 (0 ms)
+[ RUN      ] HW1Test.INVERSE1
+[       OK ] HW1Test.INVERSE1 (0 ms)
+[ RUN      ] HW1Test.INVERSE2
+[       OK ] HW1Test.INVERSE2 (0 ms)
+[ RUN      ] HW1Test.CONCATENATE1
+[       OK ] HW1Test.CONCATENATE1 (0 ms)
+[ RUN      ] HW1Test.CONCATENATE2
+[       OK ] HW1Test.CONCATENATE2 (0 ms)
+[ RUN      ] HW1Test.ERO_SWAP
+[       OK ] HW1Test.ERO_SWAP (0 ms)
+[ RUN      ] HW1Test.ERO_MULTIPLY
+[       OK ] HW1Test.ERO_MULTIPLY (0 ms)
+[ RUN      ] HW1Test.ERO_SUM
+[       OK ] HW1Test.ERO_SUM (0 ms)
+[ RUN      ] HW1Test.UPPER_TRIANGULAR1
+[       OK ] HW1Test.UPPER_TRIANGULAR1 (0 ms)
+[ RUN      ] HW1Test.BONUS
+[       OK ] HW1Test.BONUS (0 ms)
+[----------] 24 tests from HW1Test (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 24 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 24 tests.
+<<<SUCCESS>>>

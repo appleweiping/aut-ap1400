@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# Build and run one homework's GoogleTest suite with plain g++ (MSYS2 UCRT64).
+#
+# Usage:  bash scripts/build_hw.sh HW1        # build + run HW1 tests
+#         bash scripts/build_hw.sh HW2 build  # build only
+#
+# Requires third_party/lib/libgtest.a + libgmock.a (run scripts/get_gtest.sh first).
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+HW="${1:?usage: build_hw.sh HWn}"
+MODE="${2:-run}"
+DIR="$ROOT/$HW"
+TP="$ROOT/third_party"
+
+[ -d "$DIR" ] || { echo "no such homework: $HW"; exit 1; }
+[ -f "$TP/lib/libgtest.a" ] || { echo "gtest not built; run scripts/get_gtest.sh"; exit 1; }
+
+# Collect the homework's own translation units (everything in src/).
+SRCS=()
+for f in "$DIR"/src/*.cpp; do SRCS+=("$f"); done
+
+STD=17
+EXTRA_LIBS=()
+DEFS=()
+case "$HW" in
+  HW2)  STD=20; EXTRA_LIBS+=(-lssl -lcrypto)
+        # The course crypto.cpp uses OpenSSL's low-level RSA/SHA APIs, deprecated
+        # (but still present) in OpenSSL 3.x. Silence the deprecation warnings.
+        DEFS+=(-DOPENSSL_SUPPRESS_DEPRECATED) ;;
+  HW6)  STD=20 ;;
+esac
+
+BUILD="$DIR/build"
+mkdir -p "$BUILD"
+OUT="$BUILD/main.exe"
+
+echo ">> building $HW (c++$STD) ..."
+# NOTE: -static is REQUIRED on this MSYS2 UCRT64 box: its binutils 2.43.1 ld.exe
+# segfaults when producing a dynamically-linked exe that pulls in libstdc++'s
+# iostream/exception machinery (which every gtest binary does). Static linking
+# bypasses the crashing DLL-import codepath. See scripts/get_gtest.sh / README.
+g++ -std=c++$STD -O2 -static "${DEFS[@]}" \
+    -I"$DIR/include" \
+    -isystem "$TP/include" \
+    "${SRCS[@]}" \
+    -L"$TP/lib" -lgtest -lgmock \
+    "${EXTRA_LIBS[@]}" -pthread \
+    -o "$OUT"
+
+echo ">> built: $OUT"
+[ "$MODE" = build ] && exit 0
+
+# HW6 reads resources/*.csv|txt relative to the working directory.
+echo ">> running $HW tests ..."
+cd "$DIR"
+"./build/main.exe"
