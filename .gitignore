@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*/build/
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# Vendored / fetched third-party (rebuilt via scripts/get_gtest.sh)
+third_party/googletest/
+third_party/lib/
+third_party/*.a
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Results kept, but ignore scratch
+*.tmp
