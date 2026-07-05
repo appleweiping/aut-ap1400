@@ -7,10 +7,9 @@ build/
 *.out
 a.out
 
-# Vendored / fetched third-party (rebuilt via scripts/get_gtest.sh)
-third_party/googletest/
-third_party/lib/
-third_party/*.a
+# Vendored / fetched third-party GoogleTest (headers + static libs are fetched
+# and built by scripts/get_gtest.sh — not redistributed in this repo).
+third_party/
 
 # IDE / OS
 .vscode/
