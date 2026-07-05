@@ -43,7 +43,11 @@ echo ">> building $HW (c++$STD) ..."
 # segfaults when producing a dynamically-linked exe that pulls in libstdc++'s
 # iostream/exception machinery (which every gtest binary does). Static linking
 # bypasses the crashing DLL-import codepath. See scripts/get_gtest.sh / README.
-g++ -std=c++$STD -O2 -static "${DEFS[@]}" \
+# NOTE: -O0 (not -O2). HW4's unit tests deliberately call an explicit destructor
+# (ptr1.~SharedPtr()) and then read the object; at -O2 the optimizer treats the
+# destructed object as dead and keeps a stale pointer cached, breaking the read.
+# The course's own CMake build is unoptimized, so we match it.
+g++ -std=c++$STD -O0 -static "${DEFS[@]}" \
     -I"$DIR/include" \
     -isystem "$TP/include" \
     "${SRCS[@]}" \

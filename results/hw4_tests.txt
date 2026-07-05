@@ -1,0 +1,55 @@
+>> building HW4 (c++17) ...
+>> built: /d/Project/programming/aut-ap1400/HW4/build/main.exe
+>> running HW4 tests ...
+RUNNING TESTS ...
+[==========] Running 21 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 21 tests from HW4Test
+[ RUN      ] HW4Test.TEST1
+[       OK ] HW4Test.TEST1 (0 ms)
+[ RUN      ] HW4Test.TEST2
+[       OK ] HW4Test.TEST2 (0 ms)
+[ RUN      ] HW4Test.TEST3
+[       OK ] HW4Test.TEST3 (0 ms)
+[ RUN      ] HW4Test.TEST4
+[       OK ] HW4Test.TEST4 (0 ms)
+[ RUN      ] HW4Test.TEST5
+[       OK ] HW4Test.TEST5 (0 ms)
+[ RUN      ] HW4Test.TEST6
+[       OK ] HW4Test.TEST6 (0 ms)
+[ RUN      ] HW4Test.TEST7
+[       OK ] HW4Test.TEST7 (0 ms)
+[ RUN      ] HW4Test.TEST8
+[       OK ] HW4Test.TEST8 (0 ms)
+[ RUN      ] HW4Test.TEST9
+[       OK ] HW4Test.TEST9 (0 ms)
+[ RUN      ] HW4Test.TEST10
+[       OK ] HW4Test.TEST10 (0 ms)
+[ RUN      ] HW4Test.TEST11
+[       OK ] HW4Test.TEST11 (0 ms)
+[ RUN      ] HW4Test.TEST12
+[       OK ] HW4Test.TEST12 (0 ms)
+[ RUN      ] HW4Test.TEST13
+[       OK ] HW4Test.TEST13 (0 ms)
+[ RUN      ] HW4Test.TEST14
+[       OK ] HW4Test.TEST14 (0 ms)
+[ RUN      ] HW4Test.TEST15
+[       OK ] HW4Test.TEST15 (0 ms)
+[ RUN      ] HW4Test.TEST16
+[       OK ] HW4Test.TEST16 (0 ms)
+[ RUN      ] HW4Test.TEST17
+[       OK ] HW4Test.TEST17 (0 ms)
+[ RUN      ] HW4Test.TEST18
+[       OK ] HW4Test.TEST18 (0 ms)
+[ RUN      ] HW4Test.TEST19
+[       OK ] HW4Test.TEST19 (0 ms)
+[ RUN      ] HW4Test.TEST20
+[       OK ] HW4Test.TEST20 (0 ms)
+[ RUN      ] HW4Test.TEST21
+[       OK ] HW4Test.TEST21 (0 ms)
+[----------] 21 tests from HW4Test (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 21 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 21 tests.
+<<<SUCCESS>>>

@@ -1,3 +1,6 @@
+>> building HW1 (c++17) ...
+>> built: /d/Project/programming/aut-ap1400/HW1/build/main.exe
+>> running HW1 tests ...
 RUNNING TESTS ...
 [==========] Running 24 tests from 1 test suite.
 [----------] Global test environment set-up.
@@ -8,10 +11,10 @@ RUNNING TESTS ...
 [       OK ] HW1Test.ONES (0 ms)
 [ RUN      ] HW1Test.RANDOM1
 random matrix [-5, 7)
-    -0.272     -2.089     -0.431     -0.472 
-    -0.615     -0.987     -2.928     -2.983 
-    -3.557      5.266     -3.213      1.053 
-    -4.412     -3.698      5.591      0.204 
+     4.682      4.258     -0.557     -1.509 
+    -3.846      1.674      5.690      4.793 
+    -1.695      4.971      0.982      1.116 
+    -2.161     -4.974     -4.553     -2.043 
 
 [       OK ] HW1Test.RANDOM1 (0 ms)
 [ RUN      ] HW1Test.RANDOM2
@@ -56,9 +59,9 @@ random matrix [-5, 7)
 [       OK ] HW1Test.UPPER_TRIANGULAR1 (0 ms)
 [ RUN      ] HW1Test.BONUS
 [       OK ] HW1Test.BONUS (0 ms)
-[----------] 24 tests from HW1Test (1 ms total)
+[----------] 24 tests from HW1Test (2 ms total)
 
 [----------] Global test environment tear-down
-[==========] 24 tests from 1 test suite ran. (1 ms total)
+[==========] 24 tests from 1 test suite ran. (2 ms total)
 [  PASSED  ] 24 tests.
 <<<SUCCESS>>>

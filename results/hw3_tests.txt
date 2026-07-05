@@ -12,12 +12,12 @@ RUNNING TESTS ...
 [ RUN      ] HW3Test.TEST3
 [       OK ] HW3Test.TEST3 (0 ms)
 [ RUN      ] HW3Test.TEST4
-adress of node: 0x4997dff7a0
-adress of left: 0x4997dff760
-adress of right: 0x4997dff780
+adress of node: 0xbd4adff370
+adress of left: 0xbd4adff3b0
+adress of right: 0xbd4adff390
 ********************************************************************************
 PRINT A NODE
-0x4997dff7a0     => value:10        left:0x4997dff760     right:0x4997dff780     
+0xbd4adff370     => value:10        left:0xbd4adff3b0     right:0xbd4adff390     
 ********************************************************************************
 [       OK ] HW3Test.TEST4 (0 ms)
 [ RUN      ] HW3Test.TEST5
@@ -35,12 +35,12 @@ PRINT A NODE
 [ RUN      ] HW3Test.TEST11
 PRINT A BINARY SEARCH TREE
 ********************************************************************************
-0x167d89bb520    => value:25        left:0x167d89bb540    right:0x167d89bb6e0    
-0x167d89bb540    => value:10        left:0x167d89bb700    right:0x167d89bb580    
-0x167d89bb6e0    => value:50        left:0                right:0x167d89bb560    
-0x167d89bb700    => value:7         left:0                right:0                
-0x167d89bb580    => value:15        left:0                right:0                
-0x167d89bb560    => value:53        left:0                right:0                
+0x1e1682ab540    => value:25        left:0x1e1682ab640    right:0x1e1682ab560    
+0x1e1682ab640    => value:10        left:0x1e1682ab6e0    right:0x1e1682ab6a0    
+0x1e1682ab560    => value:50        left:0                right:0x1e1682ab680    
+0x1e1682ab6e0    => value:7         left:0                right:0                
+0x1e1682ab6a0    => value:15        left:0                right:0                
+0x1e1682ab680    => value:53        left:0                right:0                
 binary search tree size: 6
 ********************************************************************************
 [       OK ] HW3Test.TEST11 (0 ms)
