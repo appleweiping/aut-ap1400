@@ -1,0 +1,94 @@
+>> building HW3 (c++17) ...
+>> built: /d/Project/programming/aut-ap1400/HW3/build/main.exe
+>> running HW3 tests ...
+RUNNING TESTS ...
+[==========] Running 31 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 31 tests from HW3Test
+[ RUN      ] HW3Test.TEST1
+[       OK ] HW3Test.TEST1 (0 ms)
+[ RUN      ] HW3Test.TEST2
+[       OK ] HW3Test.TEST2 (0 ms)
+[ RUN      ] HW3Test.TEST3
+[       OK ] HW3Test.TEST3 (0 ms)
+[ RUN      ] HW3Test.TEST4
+adress of node: 0x4997dff7a0
+adress of left: 0x4997dff760
+adress of right: 0x4997dff780
+********************************************************************************
+PRINT A NODE
+0x4997dff7a0     => value:10        left:0x4997dff760     right:0x4997dff780     
+********************************************************************************
+[       OK ] HW3Test.TEST4 (0 ms)
+[ RUN      ] HW3Test.TEST5
+[       OK ] HW3Test.TEST5 (0 ms)
+[ RUN      ] HW3Test.TEST6
+[       OK ] HW3Test.TEST6 (0 ms)
+[ RUN      ] HW3Test.TEST7
+[       OK ] HW3Test.TEST7 (0 ms)
+[ RUN      ] HW3Test.TEST8
+[       OK ] HW3Test.TEST8 (0 ms)
+[ RUN      ] HW3Test.TEST9
+[       OK ] HW3Test.TEST9 (0 ms)
+[ RUN      ] HW3Test.TEST10
+[       OK ] HW3Test.TEST10 (0 ms)
+[ RUN      ] HW3Test.TEST11
+PRINT A BINARY SEARCH TREE
+********************************************************************************
+0x167d89bb520    => value:25        left:0x167d89bb540    right:0x167d89bb6e0    
+0x167d89bb540    => value:10        left:0x167d89bb700    right:0x167d89bb580    
+0x167d89bb6e0    => value:50        left:0                right:0x167d89bb560    
+0x167d89bb700    => value:7         left:0                right:0                
+0x167d89bb580    => value:15        left:0                right:0                
+0x167d89bb560    => value:53        left:0                right:0                
+binary search tree size: 6
+********************************************************************************
+[       OK ] HW3Test.TEST11 (0 ms)
+[ RUN      ] HW3Test.TEST12
+[       OK ] HW3Test.TEST12 (0 ms)
+[ RUN      ] HW3Test.TEST13
+[       OK ] HW3Test.TEST13 (0 ms)
+[ RUN      ] HW3Test.TEST14
+here
+here2
+[       OK ] HW3Test.TEST14 (0 ms)
+[ RUN      ] HW3Test.TEST15
+[       OK ] HW3Test.TEST15 (0 ms)
+[ RUN      ] HW3Test.TEST16
+[       OK ] HW3Test.TEST16 (0 ms)
+[ RUN      ] HW3Test.TEST17
+[       OK ] HW3Test.TEST17 (0 ms)
+[ RUN      ] HW3Test.TEST18
+[       OK ] HW3Test.TEST18 (0 ms)
+[ RUN      ] HW3Test.TEST19
+[       OK ] HW3Test.TEST19 (0 ms)
+[ RUN      ] HW3Test.TEST20
+[       OK ] HW3Test.TEST20 (0 ms)
+[ RUN      ] HW3Test.TEST21
+[       OK ] HW3Test.TEST21 (0 ms)
+[ RUN      ] HW3Test.TEST22
+[       OK ] HW3Test.TEST22 (0 ms)
+[ RUN      ] HW3Test.TEST23
+[       OK ] HW3Test.TEST23 (0 ms)
+[ RUN      ] HW3Test.TEST24
+[       OK ] HW3Test.TEST24 (0 ms)
+[ RUN      ] HW3Test.TEST25
+[       OK ] HW3Test.TEST25 (0 ms)
+[ RUN      ] HW3Test.TEST26
+[       OK ] HW3Test.TEST26 (0 ms)
+[ RUN      ] HW3Test.TEST27
+[       OK ] HW3Test.TEST27 (0 ms)
+[ RUN      ] HW3Test.TEST28
+[       OK ] HW3Test.TEST28 (0 ms)
+[ RUN      ] HW3Test.TEST29
+[       OK ] HW3Test.TEST29 (0 ms)
+[ RUN      ] HW3Test.TEST30
+[       OK ] HW3Test.TEST30 (0 ms)
+[ RUN      ] HW3Test.TEST31
+[       OK ] HW3Test.TEST31 (0 ms)
+[----------] 31 tests from HW3Test (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 31 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 31 tests.
+<<<SUCCESS>>>
